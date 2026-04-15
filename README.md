@@ -1,4 +1,4 @@
-# Hybrid AI CLI (hybrid-ai-cli)
+# Hybrid AI CLI
 
 A lightweight CLI tool that dynamically routes user prompts to either a **Local AI model** (for simple tasks, saving cost and preserving privacy) or a **Cloud AI model** (for complex logic and reasoning). 
 
