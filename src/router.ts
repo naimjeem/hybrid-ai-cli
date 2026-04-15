@@ -1,6 +1,7 @@
 import { Ollama } from 'ollama';
+import { OLLAMA_HOST } from './config.js';
 
-const ollama = new Ollama({ host: 'http://127.0.0.1:11434' });
+const ollama = new Ollama({ host: OLLAMA_HOST });
 
 export type IntendedTarget = 'LOCAL' | 'CLOUD';
 
@@ -20,6 +21,8 @@ Route to CLOUD if the prompt involves:
 - Deep programming or architectural design
 - Advanced logical puzzles
 - Very nuance-heavy analysis
+- Complex system design
+- CPU/GPU/TPU/Memory intensive tasks
 
 Route to LOCAL if the prompt involves:
 - Simple summarization

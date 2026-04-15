@@ -1,16 +1,13 @@
 #!/usr/bin/env node
 
+import 'dotenv/config';
 import { Command } from 'commander';
 import { input } from '@inquirer/prompts';
 import chalk from 'chalk';
 import ora from 'ora';
-import * as dotenv from 'dotenv';
 import { determineIntent } from './router.js';
 import { runLocalModel } from './localHandler.js';
 import { runCloudModel } from './cloudHandler.js';
-
-// Load env vars
-dotenv.config();
 
 const program = new Command();
 

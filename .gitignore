@@ -112,3 +112,6 @@ public
 # Build output
 dist/
 build/
+
+# Rust (native CLI)
+rust/target/

@@ -1,0 +1,22 @@
+[package]
+name = "hyai"
+version = "1.0.0"
+edition = "2021"
+description = "Hybrid AI CLI — native Rust implementation"
+license = "ISC"
+
+[[bin]]
+name = "hyai"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+colored = "2"
+dotenvy = "0.15"
+indicatif = "0.17"
+inquire = "0.7"
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
