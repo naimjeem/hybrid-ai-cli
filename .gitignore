@@ -112,3 +112,10 @@ public
 # Build output
 dist/
 build/
+target/
+
+# Test runner output generated during local experimentation
+tests/**/*.js
+tests/**/*.js.map
+tests/**/*.d.ts
+tests/**/*.d.ts.map

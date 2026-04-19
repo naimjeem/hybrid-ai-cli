@@ -11,7 +11,7 @@
     "build": "tsc",
     "start": "node ./dist/index.js",
     "dev": "tsx src/index.ts chat",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --import tsx --test ./tests"
   },
   "keywords": [],
   "author": "",

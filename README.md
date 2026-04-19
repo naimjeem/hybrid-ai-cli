@@ -66,3 +66,15 @@ hyai ask "Write a Python script that calculates the nth Fibonacci number efficie
 1. **Intent Router**: `src/router.ts` asks a fast local model if a prompt is "SIMPLE" or "COMPLEX".
 2. **Local Handler**: `src/localHandler.ts` uses `ollama` SDK.
 3. **Cloud Handler**: `src/cloudHandler.ts` uses `openai` SDK.
+
+## Rust Port
+
+A Rust scaffold now lives in [rust/README.md](/Users/naimuddinshahjalal/Codespace/Personal/hybrid-ai-poc/rust/README.md). It mirrors the current TypeScript boundaries with:
+
+- `rust/src/cli.rs`
+- `rust/src/router.rs`
+- `rust/src/local.rs`
+- `rust/src/cloud.rs`
+- `rust/src/config.rs`
+
+The Rust version is intentionally dependency-light for now so we can lock down routing behavior and unit tests before wiring in real Ollama or cloud HTTP clients.

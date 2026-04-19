@@ -1,0 +1,14 @@
+[package]
+name = "hybrid-ai-cli-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Rust scaffold for the Hybrid AI CLI port"
+license = "ISC"
+
+[lib]
+name = "hybrid_ai_cli_rs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hyai-rs"
+path = "src/main.rs"

@@ -2,15 +2,31 @@ import OpenAI from 'openai';
 import Anthropic from '@anthropic-ai/sdk';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
-export async function runCloudModel(prompt: string, model: string = 'gpt-4o'): Promise<string> {
+export type CloudProvider = 'openai' | 'anthropic' | 'gemini' | 'glm';
+
+export function getCloudProvider(model: string): CloudProvider {
   const modelName = model.toLowerCase();
 
-  // Route depending on model name
   if (modelName.includes('claude')) {
+    return 'anthropic';
+  }
+  if (modelName.includes('gemini')) {
+    return 'gemini';
+  }
+  if (modelName.includes('glm')) {
+    return 'glm';
+  }
+  return 'openai';
+}
+
+export async function runCloudModel(prompt: string, model: string = 'gpt-4o'): Promise<string> {
+  const provider = getCloudProvider(model);
+
+  if (provider === 'anthropic') {
     return runAnthropic(prompt, model);
-  } else if (modelName.includes('gemini')) {
+  } else if (provider === 'gemini') {
     return runGemini(prompt, model);
-  } else if (modelName.includes('glm')) {
+  } else if (provider === 'glm') {
     return runGLM(prompt, model);
   } else {
     // Default to OpenAI
