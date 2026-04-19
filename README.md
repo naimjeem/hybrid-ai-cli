@@ -12,7 +12,7 @@ Built as a proof-of-concept for **Hybrid Agentic Development**.
   - **Anthropic** (`claude-3-5-sonnet-latest`, `claude-3-opus-20240229`, etc.)
   - **Google Gemini** (`gemini-2.5-pro`, `gemini-2.5-flash`, etc.)
   - **Zhipu AI / GLM** (`glm-4`, etc.)
-- **Seamless Integration**: Interactive terminal UI with nice spinners and formatting.
+- **Seamless Integration**: A full-screen terminal chat UI for the interactive mode, plus fast single-shot commands.
 
 ## Setup
 
@@ -39,10 +39,12 @@ Built as a proof-of-concept for **Hybrid Agentic Development**.
 
 ### Interactive Chat Mode
 
-Start an interactive continuous chat session:
+Start the full-screen terminal UI:
 ```bash
 hyai chat
 ```
+The TUI shows message cards, live route status, model labels, and a docked prompt area. Use `/clear` to reset the viewport and `/quit` to exit.
+
 You can optionally specify models:
 ```bash
 hyai chat --local-model phi3 --cloud-model gpt-4-turbo
